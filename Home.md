@@ -1,1 +1,3 @@
-Welcome to the IntelGalileo wiki!
+Welcome to the Intel Galileo wiki!
+
+Documents are a current work in progress.....
